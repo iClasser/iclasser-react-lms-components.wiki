@@ -15,4 +15,11 @@ Make sure you have the right to the component code and not submit anything that 
 
 Whether you’re a developer looking to streamline your LMS development or a contributor eager to enhance the library, this wiki is your central resource for everything iClasser React LMS Components.
 
+# How does this component look like in production
+Here is how the component will be deployed at iClasser platform:
+
+https://github.com/user-attachments/assets/6ec05370-717b-4770-bc18-fa9951b562eb
+
+
+
 Explore the pages, get inspired, and let’s build a better LMS together!
