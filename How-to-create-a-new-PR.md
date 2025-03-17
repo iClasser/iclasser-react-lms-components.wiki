@@ -36,7 +36,7 @@ We welcome contributions from new developers and seasoned contributors alike! Fo
 - Create a new branch for your changes. Use a descriptive branch name that reflects the purpose of your work:
   
   ```bash
-  git checkout -b your-branch-name
+  git checkout -b your-branch-name upstream/develop
   ```
 
 ### 6. Make Your Changes and Commit
