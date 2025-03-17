@@ -25,11 +25,11 @@ We welcome contributions from new developers and seasoned contributors alike! Fo
   git remote add upstream https://github.com/iClasser/iclasser-react-lms-components.git
   ```
 
-### 4. Sync with the Upstream Develop Branch
+### 4. Sync with the Upstream Develop Branch (first time forked)
 - Before starting work on a new feature or fix, fetch the latest changes from the upstream repository and merge them into your local `develop` branch:
   
   ```bash
-  git fetch upstream && git pull upstream develop
+  git fetch upstream
   ```
 
 ### 5. Create a New Branch
@@ -37,6 +37,12 @@ We welcome contributions from new developers and seasoned contributors alike! Fo
   
   ```bash
   git checkout -b your-branch-name upstream/develop
+  ```
+
+fetch the latest changes from the upstream repository and merge them into your local `develop` branch:
+  
+  ```bash
+  git fetch upstream && git pull upstream develop
   ```
 
 ### 6. Make Your Changes and Commit
